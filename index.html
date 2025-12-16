@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIC TACK TOE</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <div class="msg_container hide"> 
+    <p id="msg">Winner</p>
+    <button id="new_btn">New game</button>
+    </div>
+    <select name="selectMode" id="mode">
+        <option value="pvp">Player vs Player</option>
+        <option value="ai">Player vs Ai</option>
+    </select>
+
+    <audio id="clickSound" src="click.mp3"></audio>
+    <audio id="clickSound"src="win.mp3"></audio>
+
+    
+          <h1>Tic Tack Toe</h1>
+          <p id="turn-indicator">Player O's turn</p> 
+    <div class=container>
+     <div class="game">
+    <button class=box></button>
+    <button class=box></button>
+    <button class=box></button>
+    <button class=box></button>
+    <button class=box></button>
+    <button class=box></button>
+    <button class=box></button>
+    <button class=box></button>
+    <button class=box></button>
+    </div>
+    </div>
+    <button id="reset-button">Reset game</button>
+<script src="game.js"></script>
+</body>
+
+</html>
