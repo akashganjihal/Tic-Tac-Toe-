@@ -2,7 +2,7 @@
 
 A classic Tic Tac Toe game built using **HTML, CSS, and JavaScript**, focusing on clean UI, game logic, and user experience.
 
-🔗 **Live Demo:** https://yourusername.github.io/tic-tac-toe
+🔗 **Live Demo:** https://akashganjihal.github.io/Tic-Tac-Toe-/
 
 ---
 
